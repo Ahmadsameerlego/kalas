@@ -1,0 +1,22 @@
+.py-25.bg-gray-50{
+    margin-top: 75px !important;
+}
+
+@media (max-width: 768px) {
+    .py-25.bg-gray-50{
+        margin-top: 25px !important;
+    }
+    nav.active{
+        position: fixed;
+    flex-direction: column;
+    display: flex
+;
+    right: 0;
+    background: #1b398e;
+    color: #fff;
+    top: 0;
+    width: 200px;
+    padding: 16px;
+    height: 100%;
+    }
+}
